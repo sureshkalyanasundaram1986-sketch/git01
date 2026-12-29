@@ -8,7 +8,7 @@ on:
 jobs:
   pipeline:
     name: First Pipeline
-    runs-on: ubuntu:latest
+    runs-on: ubuntu-latest
     
     steps:
       - name: First Pipeline
