@@ -1,0 +1,14 @@
+name: new pipeline
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+jobs:
+  pipeline:
+  - name: First Pipeline
+    runs-on: ubuntu:latest
+    steps:
+      run: "echo First Pipeline Executed"
+    
