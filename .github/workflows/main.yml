@@ -7,8 +7,9 @@ on:
   workflow_dispatch:
 jobs:
   pipeline:
-  - name: First Pipeline
+    name: First Pipeline
     runs-on: ubuntu:latest
-    steps:
-      run: "echo First Pipeline Executed"
     
+    steps:
+      - name: First Pipeline
+        run: cat /etc/os-release    
